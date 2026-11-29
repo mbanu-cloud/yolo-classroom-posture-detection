@@ -1,0 +1,7 @@
+class,raw,clean,removed,removed_pct,share_clean_pct
+hand_raising,13453,13449,4,0.03,22.23
+reading,24078,23233,845,3.51,38.41
+writing,9841,9148,693,7.04,15.12
+bowing_head,4962,4096,866,17.45,6.77
+turn_head,11156,10560,596,5.34,17.46
+total,63490,60486,3004,4.73,100.00

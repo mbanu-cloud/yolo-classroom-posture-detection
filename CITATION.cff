@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or the partition, please cite the article below."
+title: "Annotation Cleaning, Model Capacity, and Input Resolution in YOLO-Based Classroom Posture Detection on a Public Dataset"
+authors:
+  - family-names: Setyawan
+    given-names: Mohammad Bhanu
+  - family-names: Nimasari
+    given-names: Elok Putri
+  - family-names: Zulkarnain
+    given-names: Ismail Abdurrozzaq
+  - family-names: Mirielle
+    given-names: Clarizze Yvoine
+license: MIT
+preferred-citation:
+  type: article
+  title: "Annotation Cleaning, Model Capacity, and Input Resolution in YOLO-Based Classroom Posture Detection on a Public Dataset"
+  journal: "Journal of Information Systems and Informatics"
+  year: 2027
+  authors:
+    - family-names: Setyawan
+      given-names: Mohammad Bhanu
+    - family-names: Nimasari
+      given-names: Elok Putri
+    - family-names: Zulkarnain
+      given-names: Ismail Abdurrozzaq
+    - family-names: Mirielle
+      given-names: Clarizze Yvoine

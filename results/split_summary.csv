@@ -1,0 +1,4 @@
+split,images,videos,hand_raising,reading,writing,bowing_head,turn_head
+train,5580,121,9886,16528,6548,2712,7539
+val,1592,40,2449,4346,1776,1054,2010
+test,793,17,1114,2359,824,330,1011

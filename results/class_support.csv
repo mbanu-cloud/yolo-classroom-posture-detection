@@ -1,0 +1,5 @@
+split,set,images,hand_raising_images_eval,hand_raising_instances,reading_images_eval,reading_instances,writing_images_eval,writing_instances,bowing_head_images_eval,bowing_head_instances,turn_head_images_eval,turn_head_instances
+val,full,1592,1384,2449,1384,4346,1384,1776,398,1054,398,2010
+val,duplicate-filtered,1590,1382,2442,1382,4329,1382,1773,398,1054,398,2010
+test,full,793,683,1114,683,2359,683,824,219,330,219,1011
+test,duplicate-filtered,793,683,1114,683,2359,683,824,219,330,219,1011

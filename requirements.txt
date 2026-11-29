@@ -1,0 +1,6 @@
+ultralytics==8.4.197
+torch>=2.6
+numpy
+pandas
+pillow
+pyyaml
